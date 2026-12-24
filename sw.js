@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hostel-portal-v31';
+const CACHE_NAME = 'hostel-portal-v32';
 const ASSETS_TO_CACHE = [
     './',
     'index.html',
@@ -37,6 +37,8 @@ const ASSETS_TO_CACHE = [
     'js/gate-kiosk.js',
     'css/style.css',
     'assets/images/nbkrist-logo.png',
+    'icons/nbkrist.jpg',
+    'js/logo-fallback.js',
     'assets/images/favicon.png'
     // Note: External CDN resources (Alpine, SweetAlert2, Font Awesome, Google Fonts) 
     // are intentionally excluded as they're loaded from CDN with their own caching
